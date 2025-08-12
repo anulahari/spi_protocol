@@ -1,0 +1,1 @@
+This project implements the Serial Peripheral Interface (SPI) communication protocol using Verilog HDL. The design includes both SPI Master and SPI Slave modules, enabling full-duplex data transfer over a 4-wire interface (MOSI, MISO, SCLK, CS).
